@@ -1,0 +1,39 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Notaza API (Scaffold)",
+    "version": "1.0.0",
+    "description": "Swagger placeholder - replace with your full swagger file."
+  },
+  "paths": {
+    "/nfe/emitir": {
+      "post": {
+        "summary": "Emitir NF-e (placeholder)",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/nfe/status/{chave}": {
+      "get": {
+        "parameters": [
+          {
+            "name": "chave",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "status"
+          }
+        }
+      }
+    }
+  }
+}

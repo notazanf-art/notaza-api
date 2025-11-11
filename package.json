@@ -1,0 +1,20 @@
+{
+  "name": "notaza-api",
+  "version": "1.0.0",
+  "description": "Notaza API scaffold - replace placeholder logic with your production code",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.0.0",
+    "morgan": "^1.10.0"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
